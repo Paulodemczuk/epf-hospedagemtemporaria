@@ -47,8 +47,8 @@ O **UnBnB** é uma aplicação web de hospedagem temporária que permite aos usu
 
 1. Clone o repositório e entre na pasta da aplicação:
 ```bash
-git clone https://github.com/Paulodemczuk/unbnb.git
-cd unbnb/UnBnB
+git clone https://github.com/Paulodemczuk/epf-hospedagemtemporaria.git
+cd epf-hospedagemtemporaria/UnBnB
 ```
 
 2. Crie e ative um ambiente virtual:
